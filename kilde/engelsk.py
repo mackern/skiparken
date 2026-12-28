@@ -1,11 +1,11 @@
 """Den engelske utgaven. Kalles fra bygg.py, som eier maler, tegninger og skjermbilder."""
 
 VIDEO = [
- ('kom-i-gang','Getting started','1:50','Create an account and add your first ski.',
+ ('kom-i-gang','Getting started','1:54','Create an account and add your first ski.',
   '<ol><li>Tap <b>Create new account</b> and choose whether you are an athlete, or a ski tech, parent or coach.</li><li>Enter your name, club, email and password, and accept the terms.</li><li>Tap <b>+</b> in My Skis. Give the ski a short name, and choose brand, type and temperature category.</li><li>Add the grind if you know it, and tap <b>Save ski</b>.</li></ol>'),
  ('smorer','For ski techs, parents and coaches','2:37','Connect to an athlete, and run the tests on your own phone.',
   '<ol><li>Create your own account, and choose <b>Ski tech, parent or coach</b>. The athlete needs an account too, because that is where the skis are.</li><li>Go to <b>Home</b>, tap <b>Find</b> and search for the name. Choose <b>Can view and edit</b>, and tap <b>Ask for access</b>.</li><li>The athlete accepts under <b>Home</b>, and decides what you can do. Access can be changed or ended at any time.</li><li>Tap <b>Open</b> on the athlete, and create the test under <b>Tests</b>. The result also appears on the athlete\'s phone once you are both online.</li></ol><p class="lite">If you follow several athletes, they are all under <b>Home</b>. The bar at the top shows whose skis you are working on.</p>'),
- ('navngiving','Naming your skis','0:29','A short name makes a pair easy to find, both in the wax room and in the app.',
+ ('navngiving','Naming your skis','0:32','A short name makes a pair easy to find, both in the wax room and in the app.',
   '<ul><li>Use something already printed on the ski, such as the last digits of the serial number: 561.</li><li>If you have several brands, you can put the first letter of the brand in front. A Fischer then becomes F-561.</li><li>The colour in the list shows which temperature category you have set for the ski.</li></ul>'),
  ('testtyper','Three ways to test','0:38','A parallel test, a glide-out test and timing do not tell you the same thing. See what works when you are alone, and when there are two of you.',
   '<ul><li><b>Parallel test:</b> two pairs side by side down the same hill. This is the most reliable method.</li><li><b>Glide-out test:</b> you mark how far each pair glides. You can do it alone, but it is less certain.</li><li><b>Time:</b> you time a run down a hill, with a new pair on each run.</li></ul>'),

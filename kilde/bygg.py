@@ -103,11 +103,11 @@ SCENE = f'''<svg class="scene" viewBox="0 0 1440 800" preserveAspectRatio="xMaxY
 
 # ---------- videoer ----------
 VIDEO = [
- ('kom-i-gang','Kom i gang','1:50','Lag en konto og legg inn den første skien.',
+ ('kom-i-gang','Kom i gang','1:54','Lag en konto og legg inn den første skien.',
   '<ol><li>Trykk <b>Opprett ny konto</b> og velg om du er utøver, eller smører, forelder eller trener.</li><li>Fyll inn navn, klubb, e-post og passord, og godta vilkårene.</li><li>Trykk <b>+</b> i Mine ski. Gi skien et kort navn, og velg merke, type og temperaturkategori.</li><li>Legg til slipen hvis du kjenner den, og trykk <b>Lagre ski</b>.</li></ol>'),
  ('smorer','For smører, forelder og trener','2:37','Koble deg til en utøver, og kjør testene på din egen telefon.',
   '<ol><li>Lag din egen konto, og velg <b>Smører, forelder eller trener</b>. Utøveren må også ha konto, for skiene ligger der.</li><li>Gå til <b>Hjem</b>, trykk <b>Finn</b> og søk på navnet. Velg <b>Kan se og endre</b>, og trykk <b>Be om tilgang</b>.</li><li>Utøveren godtar på <b>Hjem</b>, og bestemmer hva du får gjøre. Tilgangen kan endres eller avsluttes når som helst.</li><li>Trykk <b>Åpne</b> på utøveren, og lag testen under <b>Tester</b>. Resultatet kommer også på telefonen til utøveren når begge har nett.</li></ol><p class="lite">Følger du flere utøvere, ligger alle på <b>Hjem</b>. Linjen øverst viser hvem sine ski du er inne på.</p>'),
- ('navngiving','Gi skiene gode navn','0:29','Et kort navn gjør paret lett å finne igjen, både i skiboden og i appen.',
+ ('navngiving','Gi skiene gode navn','0:32','Et kort navn gjør paret lett å finne igjen, både i skiboden og i appen.',
   '<ul><li>Bruk noe som allerede står på skien, for eksempel de siste sifrene i serienummeret: 561.</li><li>Har du flere skimerker, kan du sette forbokstaven i merket foran. Da blir en Fischer til F-561.</li><li>Fargen i listen viser hvilken temperaturkategori du har satt på skien.</li></ul>'),
  ('testtyper','Tre måter å teste på','0:38','Parallelltest, lengdetest og tidtaking gir ulikt svar. Se hva som passer når du er alene, og når dere er to.',
   '<ul><li><b>Parallelltest:</b> to par side om side ned samme bakke. Dette er den mest pålitelige metoden.</li><li><b>Lengdetest:</b> du merker av hvor langt hvert par glir. Den går fint alene, men er mer usikker.</li><li><b>Tid:</b> du tar tiden ned en bakke, med et nytt par på hvert drag.</li></ul>'),
