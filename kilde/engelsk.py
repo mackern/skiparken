@@ -64,7 +64,7 @@ def lag(b):
 <section class="band is flush"><div class="inn duo">
 <div><h2>Find the winner with a cup</h2>
 <p>The pairs meet two by two in parallel tests until one is left. The app sets up the rounds and works out how far each pair is behind the winner.</p>
-<p><a href="help.html#cup" style="color:inherit;font-weight:700">Watch the cup video</a></p></div>
+<p><a href="help.html#cup" style="font-weight:700">Watch the cup video</a></p></div>
 <div class="utsnitt">{app('cup','A cup where ski 513 has beaten 648 and 231')}</div>
 </div></section>
 <section class="band"><div class="inn duo">
@@ -100,7 +100,7 @@ def lag(b):
 <nav class="innhold" aria-label="On this page">{''.join(f'<a href="#{v[0]}">{v[1]}</a>' for v in VIDEO)}<a href="#questions">Common questions</a></nav>
 </div></section>
 <div class="band"><div class="inn">{leksjoner}</div></div>
-<section class="band is" id="questions" style="--strek:#0b1f3f40"><div class="inn duo" style="align-items:start">
+<section class="band is" id="questions" style="--strek:#3a4753"><div class="inn duo" style="align-items:start">
 <div><h2>Common questions</h2><p>If you cannot find the answer, write to <a href="mailto:support@skitesting.com" style="color:inherit">support@skitesting.com</a>.</p></div>
 <div>{''.join(f'<details><summary>{s}</summary><p>{a}</p></details>' for s,a in SPØRSMÅL).replace('<a href','<a style="color:inherit" href')}</div>
 </div></section>

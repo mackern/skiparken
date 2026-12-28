@@ -65,12 +65,12 @@ def side(fil, tittel, om, innhold, skript=(), aktiv=None):
 ''', encoding='utf-8')
 
 # ---------- forsidebildet: skiparken som står i snøen, med appen i midten ----------
-def ski(x, topp, vinkel, farge, mørk, navn, lys='#ffffff'):
+def ski(x, topp, vinkel, farge, mørk, navn, lys='#ffffff', stripe=''):
     b = 30; bunn = 800
     return f'''<g transform="rotate({vinkel} {x} {bunn})">
 <path id="s" d="M{x-b} {bunn} L{x-b+3} {topp+60} C{x-b+3} {topp+10} {x-14} {topp} {x} {topp} C{x+14} {topp} {x+b-3} {topp+10} {x+b-3} {topp+60} L{x+b} {bunn}Z" fill="{farge}"/>
 <path d="M{x-b} {bunn} L{x-b+3} {topp+60} C{x-b+3} {topp+10} {x-14} {topp} {x} {topp} C{x-8} {topp+8} {x-10} {topp+40} {x-10} {topp+80} L{x-12} {bunn}Z" fill="{mørk}" opacity=".55"/>
-<path d="M{x-b+2} {topp+285} l{2*b-4} -34 v16 l-{2*b-4} 34z M{x-b+2} {topp+315} l{2*b-4} -34 v16 l-{2*b-4} 34z" fill="{mørk}"/>
+<path d="M{x-b+2} {topp+285} l{2*b-4} -34 v16 l-{2*b-4} 34z M{x-b+2} {topp+315} l{2*b-4} -34 v16 l-{2*b-4} 34z" fill="{stripe or mørk}"/>
 <text x="{x}" y="{topp+110}" text-anchor="middle" transform="rotate(-90 {x} {topp+140}) translate(0 40)" font-size="34" font-weight="800" fill="{lys}">{navn}</text></g>'''.replace(' id="s"','')
 def fjell(y, h, n, frø):
     p=f'M0 {y}'
@@ -84,21 +84,21 @@ def skog(y, n, h, frø):
         d+=f'M{x-t*.24:.0f} {y+20} L{x:.0f} {y-t:.0f} L{x+t*.24:.0f} {y+20}Z'
     return d
 SCENE = f'''<svg class="scene" viewBox="0 0 1440 800" preserveAspectRatio="xMaxYMax slice" role="img" aria-label="Seks ski står i snøen på hver side av en telefon som viser skiene i Skiparken">
-<defs><linearGradient id="snø" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#cfe4f8"/></linearGradient></defs>
-<path d="{fjell(560,250,9,1.9)}" fill="#3f86cc" opacity=".55"/>
-<path d="{fjell(610,170,13,2.6)}" fill="#1f5c9c"/>
-<path d="{skog(640,60,95,2.3)}" fill="#0f3566"/>
-<path d="M0 640 C300 610 700 660 1000 632 S1340 630 1440 645 V800 H0Z" fill="#a9d0f5"/>
-{ski(868,150,-5,'#22a35a','#0f6b39','231')}
-{ski(944,90,-2.5,'#3b8df0','#1b58ab','513')}
-{ski(1318,120,2.5,'#e0413a','#96201c','877')}
-{ski(1384,200,2.5,'#3b8df0','#1b58ab','648')}
-<g transform="rotate(1 1136 800)"><rect x="996" y="150" width="280" height="640" rx="42" fill="#071630"/><rect x="998" y="152" width="276" height="640" rx="40" fill="none" stroke="#5d83b3" stroke-width="2"/>
+<defs><linearGradient id="snø" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3f7f9"/><stop offset="1" stop-color="#c3d0d9"/></linearGradient></defs>
+<path d="{fjell(560,250,9,1.9)}" fill="#33434f" opacity=".6"/>
+<path d="{fjell(610,170,13,2.6)}" fill="#1c2833"/>
+<path d="{skog(640,60,95,2.3)}" fill="#0b1218"/>
+<path d="M0 640 C300 610 700 660 1000 632 S1340 630 1440 645 V800 H0Z" fill="#83949f"/>
+{ski(868,150,-5,'#1fbf6b','#0d7540','231')}
+{ski(944,90,-2.5,'#34424e','#141d25','513','#d9ff3f','#d9ff3f')}
+{ski(1318,120,2.5,'#ff4d3d','#a8241a','877')}
+{ski(1384,200,2.5,'#3f8fe8','#1b58ab','648')}
+<g transform="rotate(1 1136 800)"><rect x="996" y="150" width="280" height="640" rx="42" fill="#262f38"/><rect x="998" y="152" width="276" height="640" rx="40" fill="none" stroke="#6b7a87" stroke-width="2"/>
 <clipPath id="skjerm"><rect x="1007" y="161" width="258" height="620" rx="32"/></clipPath><image href="{{r}}bilder/app-ski.webp" x="1007" y="161" width="258" height="527" clip-path="url(#skjerm)"/></g>
-{ski(1010,330,-7,'#f4f8fc','#a8bdd4','402','#0b1f3f')}
-{ski(1262,310,4,'#ff7a1a','#b34a05','561','#0b1f3f')}
+{ski(1010,330,-7,'#f3f7f9','#a9b8c4','402','#0c1116')}
+{ski(1262,310,4,'#d9ff3f','#8fae12','561','#0c1116')}
 <path d="M0 716 C260 676 560 736 820 700 C940 684 1020 706 1140 694 C1270 682 1360 690 1440 704 V800 H0Z" fill="url(#snø)"/>
-<path d="M0 760 C300 736 700 776 1440 742" fill="none" stroke="#9fc6ec" stroke-width="5"/><path d="M0 778 C300 754 700 794 1440 760" fill="none" stroke="#9fc6ec" stroke-width="5"/>
+<path d="M0 760 C300 736 700 776 1440 742" fill="none" stroke="#8d9ca8" stroke-width="5"/><path d="M0 778 C300 754 700 794 1440 760" fill="none" stroke="#8d9ca8" stroke-width="5"/>
 </svg>'''
 
 # ---------- videoer ----------
@@ -139,13 +139,13 @@ ARTIKLER = [
 # Små tegninger til artikkellisten
 def bilde(n):
     if n=='parallelltest':
-        g='<rect width="260" height="162" fill="#4aa3f5"/><path d="M0 60 L260 96 V162 H0Z" fill="#dcecfb"/><g transform="rotate(8 130 100)"><path d="M70 88 H176 q12 0 18 -10" stroke="#ff7a1a" stroke-width="9" fill="none" stroke-linecap="round"/><path d="M34 118 H140 q12 0 18 -10" stroke="#12366b" stroke-width="9" fill="none" stroke-linecap="round"/><path d="M160 66 V140 M196 66 V140" stroke="#0b1f3f" stroke-width="2" stroke-dasharray="3 5"/><path d="M160 138 H196" stroke="#0b1f3f" stroke-width="4"/></g>'
+        g='<rect width="260" height="162" fill="#2b3b49"/><path d="M0 60 L260 96 V162 H0Z" fill="#dfe7ec"/><g transform="rotate(8 130 100)"><path d="M70 88 H176 q12 0 18 -10" stroke="#ff4d3d" stroke-width="9" fill="none" stroke-linecap="round"/><path d="M34 118 H140 q12 0 18 -10" stroke="#0c1116" stroke-width="9" fill="none" stroke-linecap="round"/><path d="M160 66 V140 M196 66 V140" stroke="#0c1116" stroke-width="2" stroke-dasharray="3 5"/><path d="M160 138 H196" stroke="#0c1116" stroke-width="4"/></g>'
     elif n=='slip-og-fore':
-        fin=''.join(f'<path d="M{x} 0 V162" stroke="#1b58ab" stroke-width="1.5"/>' for x in range(6,128,7))
+        fin=''.join(f'<path d="M{x} 0 V162" stroke="#8fc0ff" stroke-width="1.5"/>' for x in range(6,128,7))
         grov=''.join(f'<path d="M{x-40} 162 L{x+40} 0 M{x+40} 162 L{x-40} 0" stroke="#7d1a16" stroke-width="4"/>' for x in range(130,300,26))
-        g=f'<rect width="130" height="162" fill="#4aa3f5"/>{fin}<clipPath id="h"><rect x="130" width="130" height="162"/></clipPath><g clip-path="url(#h)"><rect x="130" width="130" height="162" fill="#e0413a"/>{grov}</g>'
+        g=f'<rect width="130" height="162" fill="#1f66c1"/>{fin}<clipPath id="h"><rect x="130" width="130" height="162"/></clipPath><g clip-path="url(#h)"><rect x="130" width="130" height="162" fill="#e0413a"/>{grov}</g>'
     else:
-        g='<rect width="260" height="162" fill="#12366b"/><circle cx="196" cy="58" r="30" fill="#ff7a1a"/><path d="M0 40 C60 44 96 120 170 126 S230 128 260 126 V162 H0Z" fill="#dcecfb"/><path d="M34 47 V22 h26 l-7 8 7 8 H34" stroke="#ff7a1a" stroke-width="3" fill="#ff7a1a"/><path d="M196 126 V101 h26 l-7 8 7 8 H196" stroke="#0b1f3f" stroke-width="3" fill="#0b1f3f"/>'
+        g='<rect width="260" height="162" fill="#1c2833"/><circle cx="196" cy="58" r="30" fill="#d9ff3f"/><path d="M0 40 C60 44 96 120 170 126 S230 128 260 126 V162 H0Z" fill="#dfe7ec"/><path d="M34 47 V22 h26 l-7 8 7 8 H34" stroke="#d9ff3f" stroke-width="3" fill="#d9ff3f"/><path d="M196 126 V101 h26 l-7 8 7 8 H196" stroke="#ff4d3d" stroke-width="3" fill="#ff4d3d"/>'
     return f'<svg viewBox="0 0 260 162" preserveAspectRatio="xMidYMid slice" aria-hidden="true">{g}</svg>'
 
 # ---------- sidene ----------
@@ -168,7 +168,7 @@ side('index.html','Skiparken: hold orden på langrennsskiene','Skiparken er en a
 <section class="band is flush"><div class="inn duo">
 <div><h2>Finn vinneren med cup</h2>
 <p>Parene møtes to og to i parallelltest til ett står igjen. Appen setter opp rundene og regner ut hvor langt bak vinneren hvert par er.</p>
-<p><a href="hjelp.html#cup" style="color:inherit;font-weight:700">Se video om cup</a></p></div>
+<p><a href="hjelp.html#cup" style="font-weight:700">Se video om cup</a></p></div>
 <div class="utsnitt"><img src="bilder/app-cup.webp" alt="Cup der ski 513 har slått 648 og 231" width="760" height="1551" loading="lazy"></div>
 </div></section>
 <section class="band"><div class="inn duo">
@@ -215,7 +215,7 @@ side('hjelp.html','Hjelp og videoer – Skiparken','Korte videoer som viser hvor
 <nav class="innhold" aria-label="På denne siden">{''.join(f'<a href="#{v[0]}">{v[1]}</a>' for v in VIDEO)}<a href="#sporsmal">Vanlige spørsmål</a></nav>
 </div></section>
 <div class="band"><div class="inn">{''.join(map(leksjon,VIDEO))}</div></div>
-<section class="band is" id="sporsmal" style="--strek:#0b1f3f40"><div class="inn duo" style="align-items:start">
+<section class="band is" id="sporsmal" style="--strek:#3a4753"><div class="inn duo" style="align-items:start">
 <div><h2>Vanlige spørsmål</h2><p>Finner du ikke svaret, skriv til <a href="mailto:support@skitesting.com" style="color:inherit">support@skitesting.com</a>.</p></div>
 <div>{''.join(f'<details><summary>{s}</summary><p>{a}</p></details>' for s,a in SPØRSMÅL).replace('<a href','<a style="color:inherit" href')}</div>
 </div></section>
