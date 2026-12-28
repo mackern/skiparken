@@ -3,14 +3,14 @@
 
 Prøveversjon:  python3 bygg.py .. https://mackern.github.io/skiparken/
 Eget domene:   python3 bygg.py .. https://skitesting.com/
-Bare på eget domene kan søkemotorer ta med siden.
+Søkemotorer slipper til først når PRØVE settes til False.
 """
 import sys, pathlib, html, math
 from urllib.parse import urlparse
 UT = pathlib.Path(sys.argv[1])
 SITE = sys.argv[2]
 ROT = urlparse(SITE).path
-PRØVE = 'github.io' in SITE
+PRØVE = True  # True = søkemotorer holdes ute. Sett til False når siden er ferdig.
 MENY = [('index.html','Forside'),('hjelp.html','Hjelp'),('artikler/index.html','Artikler'),('om-oss.html','Om oss')]
 APP = 'https://app.skitesting.com/'
 # Samme side på begge språk
