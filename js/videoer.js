@@ -10,6 +10,7 @@ const YOUTUBE = {
   'duell': { nb: '', en: '' },
   'cup': { nb: '', en: '' },
   'slip': { nb: '', en: '' },
+  'lan': { nb: '', en: '' },
 };
 
 const VIDEOMAPPE = new URL('../video/', document.currentScript.src);

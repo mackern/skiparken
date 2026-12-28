@@ -15,6 +15,8 @@ VIDEO = [
   '<ul><li>With an odd number, one pair gets a walkover and sits out the round.</li><li>Each duel is two runs with a ski swap.</li><li>The app adds up the distances, so every pair gets a number against the cup winner.</li><li>You can set up the duels in advance, or choose skis as you go.</li></ul>'),
  ('slip','Grinds and the timeline','0:51','See whether a new grind made the ski better.',
   '<ol><li>Record the grind on the ski with type, RA and date.</li><li>Test the ski again, preferably against the same pairs as before.</li><li>Open the timeline, and compare tests in similar conditions before and after the grind.</li></ol>'),
+ ('lan','Lend, transfer or sell skis','2:28','Let someone try a pair, or pass it on with its grinds and test history.',
+  '<ul><li><b>Lending:</b> open the ski, tap <b>Transfer or lend out</b> and choose <b>Lend out</b>. You must be connected in the app. The borrower accepts under <b>Home</b>, and can test the ski against their own.</li><li><b>After the loan:</b> the borrower taps <b>Return ski</b>. If the ski is staying there, the owner taps <b>Make permanent</b>.</li><li><b>Siblings:</b> if you have access to both, you can tap <b>Add skis from others</b> when you choose skis for a test.</li><li><b>Selling:</b> choose <b>Transfer</b> and <b>With a code</b>, and send the code to the buyer. The buyer taps <b>Have a transfer code?</b> in My Skis.</li></ul><p class="lite">The ski stays yours until the code is used. You arrange the payment yourselves, outside the app.</p>'),
 ]
 ARTIKLER = [
  ('parallelltest','parallel-test','How to run a parallel test','Two pairs of skis, two skiers and two runs. Swap skis between the runs, and you measure the skis, not the skiers.'),

@@ -117,6 +117,8 @@ VIDEO = [
   '<ul><li>Er det et oddetall, får ett par walkover og står over runden.</li><li>Hver duell er to turer med skibytte.</li><li>Appen legger sammen avstandene, så alle par får et tall mot cupvinneren.</li><li>Dere kan sette opp duellene på forhånd, eller velge ski underveis.</li></ul>'),
  ('slip','Slip og tidslinje','0:51','Se om en ny slip gjorde skien bedre.',
   '<ol><li>Registrer slipen på skien med type, RA og dato.</li><li>Test skien på nytt, helst mot de samme parene som før.</li><li>Åpne tidslinjen, og sammenlign tester på likt føre før og etter slipen.</li></ol>'),
+ ('lan','Lån ut, overfør eller selg ski','2:28','La noen prøve et par, eller gi det videre med slip og testhistorikk.',
+  '<ul><li><b>Låne ut:</b> åpne skien, trykk <b>Overfør eller lån ut</b> og velg <b>Lån ut</b>. Dere må være koblet sammen i appen. Mottakeren godtar på <b>Hjem</b>, og kan teste skien mot sine egne.</li><li><b>Etter lånet:</b> den som låner, trykker <b>Lever tilbake</b>. Skal skien bli der, trykker eieren <b>Gjør permanent</b>.</li><li><b>Søsken:</b> har du tilgang til begge, kan du trykke <b>Legg til ski fra andre</b> når du velger ski til en test.</li><li><b>Selge:</b> velg <b>Overfør</b> og <b>Med kode</b>, og send koden til kjøperen. Kjøperen trykker <b>Har du en overføringskode?</b> i Mine ski.</li></ul><p class="lite">Skien er din til koden er brukt. Betalingen ordner dere selv, utenfor appen.</p>'),
 ]
 TITTEL = {v[0]:v for v in VIDEO}
 def leksjon(v):
