@@ -4,6 +4,7 @@
 // "en" er for en egen engelsk video. Er den tom, viser den engelske siden den norske.
 const YOUTUBE = {
   'kom-i-gang': { nb: '', en: '' },
+  'smorer': { nb: '', en: '' },
   'navngiving': { nb: '', en: '' },
   'testtyper': { nb: '', en: '' },
   'duell': { nb: '', en: '' },
