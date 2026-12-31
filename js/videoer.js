@@ -9,6 +9,7 @@ const YOUTUBE = {
   'testtyper': { nb: '', en: '' },
   'duell': { nb: '', en: '' },
   'cup': { nb: '', en: '' },
+  'produkttest': { nb: '', en: '' },
   'slip': { nb: '', en: '' },
   'lan': { nb: '', en: '' },
 };
